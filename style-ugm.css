@@ -939,3 +939,5 @@ code {
   .hero h1 { font-size: 26px; }
 }
 .mk-code { font-family: var(--mono); font-size: .75em; opacity: .65; }
+.nav-links a { white-space: nowrap; }
+.nav-inner.container { max-width: 1280px; }
