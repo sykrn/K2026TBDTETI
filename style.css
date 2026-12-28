@@ -653,3 +653,5 @@ code { font-family: var(--mono); font-size: 11px; color: var(--gray-500); }
 }
 
 
+
+.mk-code { font-family: var(--mono); font-size: .75em; opacity: .65; }
