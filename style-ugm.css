@@ -938,3 +938,4 @@ code {
   .presentation-controls { bottom: 16px; right: 12px; }
   .hero h1 { font-size: 26px; }
 }
+.mk-code { font-family: var(--mono); font-size: .75em; opacity: .65; }
